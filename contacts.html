@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти — Подорожі Україною</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🇺🇦 Подорожі Україною</h1>
+        <p>Відкрий для себе красу рідної країни!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="destinations.html">Напрямки</a>
+        <a href="contacts.html">Контакти</a>
+    </nav>
+
+    <main>
+        <h2 class="page-title">Зворотний зв'язок</h2>
+        <p class="subtitle">
+            Поділися своїми враженнями від подорожей Україною!
+        </p>
+
+        <section class="contact-section">
+            <h3>Напиши нам</h3>
+
+            <form onsubmit="event.preventDefault(); alert('Дякуємо! Це демонстраційна форма.'); this.reset();">
+
+                <label for="name">Ваше ім'я:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Введіть ваше ім'я" required>
+
+                <label for="email">Електронна пошта:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Введіть вашу електронну пошту" required>
+
+                <label for="destination">Улюблене місце в Україні:</label>
+                <select id="destination" name="destination">
+                    <option value="">Оберіть напрямок</option>
+                    <option>Карпати</option>
+                    <option>Львів</option>
+                    <option>Київ</option>
+                    <option>Одеса</option>
+                    <option>Кам'янець-Подільський</option>
+                    <option>Харків</option>
+                    <option>Інше місце</option>
+                </select>
+
+                <label for="message">Ваше повідомлення:</label>
+                <textarea id="message" name="message" rows="5"
+                          placeholder="Поділіться своїми враженнями..."
+                          required></textarea>
+
+                <button type="submit">Надіслати повідомлення</button>
+
+            </form>
+        </section>
+
+        <section class="contact-info">
+            <h3>Про проєкт</h3>
+            <p>Авторка: Софія Гайдукова</p>
+            <p>📍 Україна, Харків</p>
+            <p>Навчальний проєкт з інформатики.</p>
+            <p>Створено з любов'ю до України! 💙💛</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Подорожі Україною</p>
+        <p>З любов'ю до рідної країни 💙💛</p>
+        <p>Авторка проєкту — Софія Гайдукова</p>
+    </footer>
+
+</body>
+</html>
